@@ -40,7 +40,7 @@ What I wanted from this project:
 
 ![Database dump files](images/database-dumps.png)
 
-![Partition layout](images/partition-layout.png)
+![Backup folder on gaming PC](images/backup-pc-folder.png)
 
 ## Limitations and Next Steps
 
