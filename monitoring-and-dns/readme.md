@@ -21,7 +21,7 @@ See what my server is doing at a glance, and block ads and trackers at the DNS l
 
 ![Beszel dashboard](images/beszel.png)
 
-![Pi-hole dashboard](images/pihole.png)
+![Pi-hole dashboard](images/pi-hole.png)
 
 ![Homarr dashboard](images/homarr.png)
 
